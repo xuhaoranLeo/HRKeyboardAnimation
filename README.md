@@ -1,3 +1,5 @@
+
+
 # HRKeyboardAnimation
 傻瓜式防键盘遮挡输入
 
@@ -10,6 +12,8 @@ pod 'HRKeyboardAnimation', '~> 0.0.1'
 ###只需要三步就可以完成操作
 
 #####添加观察者
+
+需要先引入头文件：`UIView+KeyboardAnimation.h`
 
 ```
 - (void)viewDidLoad {
